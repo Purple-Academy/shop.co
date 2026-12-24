@@ -1,0 +1,29 @@
+[
+  {
+    "key": "9-Large-White",
+    "title": "Gradient Graphic T-shirt",
+    "image": "/images/product-9.png",
+    "price": 145,
+    "size": "Large",
+    "color": "White",
+    "quantity": 1
+  },
+  {
+    "key": "3-Medium-Red",
+    "title": "Checkered Shirt",
+    "image": "/images/product-3.png",
+    "price": 180,
+    "size": "Medium",
+    "color": "Red",
+    "quantity": 1
+  },
+  {
+    "key": "2-Large-Blue",
+    "title": "Skinny Fit Jeans",
+    "image": "/images/product-2.png",
+    "price": 240,
+    "size": "Large",
+    "color": "Blue",
+    "quantity": 1
+  }
+]

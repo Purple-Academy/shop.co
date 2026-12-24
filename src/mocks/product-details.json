@@ -1,0 +1,80 @@
+{
+  "productId": 13,
+  "images": ["/images/product-13-a.png", "/images/product-13-b.png", "/images/product-13-c.png"],
+  "description": "This graphic t-shirt works for any occasion. It is made from a soft, breathable fabric that is comfortable all day and easy to style.",
+  "colors": [
+    {
+      "name": "Olive",
+      "value": "#4f4631"
+    },
+    {
+      "name": "Green",
+      "value": "#314f4a"
+    },
+    {
+      "name": "Navy",
+      "value": "#31344f"
+    }
+  ],
+  "sizes": ["Small", "Medium", "Large", "X-Large"],
+  "reviewsTotal": 451,
+  "reviews": [
+    {
+      "id": 1,
+      "author": "Samantha D.",
+      "rating": 4.5,
+      "text": "I love this shirt. The print is clear, the fabric is soft and it became my favorite very quickly.",
+      "date": "August 14, 2023"
+    },
+    {
+      "id": 2,
+      "author": "Alex M.",
+      "rating": 4,
+      "text": "Better than the photos. The colors are strong and the print quality is great. Recommended.",
+      "date": "August 15, 2023"
+    },
+    {
+      "id": 3,
+      "author": "Ethan R.",
+      "rating": 3.5,
+      "text": "It feels good to wear and the fit is right. The small details show that someone cared about the design.",
+      "date": "August 16, 2023"
+    },
+    {
+      "id": 4,
+      "author": "Olivia P.",
+      "rating": 4,
+      "text": "Simple and useful. The fabric is comfortable and it works with almost everything I own.",
+      "date": "August 17, 2023"
+    },
+    {
+      "id": 5,
+      "author": "Liam K.",
+      "rating": 4,
+      "text": "Soft material and a design that people notice. I wear it at least once a week.",
+      "date": "August 18, 2023"
+    },
+    {
+      "id": 6,
+      "author": "Ava H.",
+      "rating": 4.5,
+      "text": "A nice shirt with a good idea behind it. The print still looks new after many washes.",
+      "date": "August 19, 2023"
+    }
+  ],
+  "specs": [
+    ["Material", "100% cotton"],
+    ["Fit", "Regular"],
+    ["Care", "Machine wash at 30 degrees"]
+  ],
+  "faqs": [
+    {
+      "question": "How do I choose my size?",
+      "answer": "Take your usual size. For a looser fit, go one size up."
+    },
+    {
+      "question": "Can I return it?",
+      "answer": "This is a demo shop, so nothing is really sold here."
+    }
+  ]
+}

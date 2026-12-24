@@ -1,0 +1,19 @@
+[
+  {
+    "label": "Shop",
+    "to": "/catalog",
+    "dropdown": true
+  },
+  {
+    "label": "On Sale",
+    "to": "/catalog"
+  },
+  {
+    "label": "New Arrivals",
+    "to": "/catalog"
+  },
+  {
+    "label": "Brands",
+    "to": "/catalog"
+  }
+]

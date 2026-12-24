@@ -1,0 +1,66 @@
+{
+  "total": 100,
+  "pages": [1, 2, "...", 9, 10],
+  "types": ["T-shirts", "Shorts", "Shirts", "Hoodie", "Jeans"],
+  "styles": ["Casual", "Formal", "Party", "Gym"],
+  "sizes": [
+    "XX-Small",
+    "X-Small",
+    "Small",
+    "Medium",
+    "Large",
+    "X-Large",
+    "XX-Large",
+    "3X-Large",
+    "4X-Large"
+  ],
+  "colors": [
+    {
+      "name": "Green",
+      "value": "#00c12b"
+    },
+    {
+      "name": "Red",
+      "value": "#f50606"
+    },
+    {
+      "name": "Yellow",
+      "value": "#f5dd06"
+    },
+    {
+      "name": "Orange",
+      "value": "#f57906"
+    },
+    {
+      "name": "Cyan",
+      "value": "#06caf5"
+    },
+    {
+      "name": "Blue",
+      "value": "#063af5"
+    },
+    {
+      "name": "Purple",
+      "value": "#7d06f5"
+    },
+    {
+      "name": "Pink",
+      "value": "#f506a4"
+    },
+    {
+      "name": "White",
+      "value": "#ffffff"
+    },
+    {
+      "name": "Black",
+      "value": "#000000"
+    }
+  ],
+  "selected": {
+    "type": null,
+    "color": "Blue",
+    "size": "Large",
+    "style": null,
+    "price": [50, 200]
+  }
+}

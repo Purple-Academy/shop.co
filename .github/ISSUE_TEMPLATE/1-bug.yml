@@ -1,0 +1,50 @@
+name: Bug
+description: Something is broken
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: "Page"
+      options:
+        - "Home"
+        - "Catalog"
+        - "Product"
+        - "Cart"
+        - "All pages"
+    validations:
+      required: true
+  - type: input
+    id: width
+    attributes:
+      label: "Screen width and browser"
+      placeholder: "390px, Chrome"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How to see it"
+      placeholder: "1. Open the menu\n2. Scroll down"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: "What happens"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should happen"
+    validations:
+      required: true
+  - type: textarea
+    id: shot
+    attributes:
+      label: "Screenshot"
+      placeholder: "Drag an image here"
+    validations:
+      required: true

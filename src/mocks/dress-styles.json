@@ -1,0 +1,22 @@
+[
+  {
+    "id": "casual",
+    "name": "Casual",
+    "image": "/images/style-casual.png"
+  },
+  {
+    "id": "formal",
+    "name": "Formal",
+    "image": "/images/style-formal.png"
+  },
+  {
+    "id": "party",
+    "name": "Party",
+    "image": "/images/style-party.png"
+  },
+  {
+    "id": "gym",
+    "name": "Gym",
+    "image": "/images/style-gym.png"
+  }
+]

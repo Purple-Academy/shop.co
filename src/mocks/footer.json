@@ -1,0 +1,62 @@
+{
+  "text": "We have clothes that suit your style and that you are proud to wear. From women to men.",
+  "socials": [
+    {
+      "label": "Twitter",
+      "icon": "/images/social-twitter.png"
+    },
+    {
+      "label": "Facebook",
+      "icon": "/images/social-facebook.png"
+    },
+    {
+      "label": "Instagram",
+      "icon": "/images/social-instagram.png"
+    },
+    {
+      "label": "GitHub",
+      "icon": "/images/social-github.png"
+    }
+  ],
+  "columns": [
+    {
+      "title": "Company",
+      "links": ["About", "Features", "Works", "Career"]
+    },
+    {
+      "title": "Help",
+      "links": ["Customer Support", "Delivery Details", "Terms & Conditions", "Privacy Policy"]
+    },
+    {
+      "title": "FAQ",
+      "links": ["Account", "Manage Deliveries", "Orders", "Payments"]
+    },
+    {
+      "title": "Resources",
+      "links": ["Free eBooks", "Development Tutorial", "How to - Blog", "Youtube Playlist"]
+    }
+  ],
+  "copyright": "Shop.co © 2000-2023, All Rights Reserved",
+  "payments": [
+    {
+      "label": "Visa",
+      "icon": "/images/pay-visa.png"
+    },
+    {
+      "label": "Mastercard",
+      "icon": "/images/pay-mastercard.png"
+    },
+    {
+      "label": "PayPal",
+      "icon": "/images/pay-paypal.png"
+    },
+    {
+      "label": "Apple Pay",
+      "icon": "/images/pay-apple-pay.png"
+    },
+    {
+      "label": "Google Pay",
+      "icon": "/images/pay-google-pay.png"
+    }
+  ]
+}

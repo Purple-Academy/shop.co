@@ -1,0 +1,37 @@
+name: Check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Only allowed files are changed
+        # The teacher can add the label "teacher" to a PR to skip this step.
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'teacher')
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          allowed='^(src/scss/|design/(desktop|mobile)/)'
+          case "$BRANCH" in practice/*) allowed='^package\.json$' ;; esac
+          wrong=$(git diff --name-only "$BASE"...HEAD | grep -Ev "$allowed" || true)
+          if [ -n "$wrong" ]; then
+            echo "::error::These files should not change in a student PR:"
+            echo "$wrong"
+            exit 1
+          fi
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint:scss
+      - run: npm run build

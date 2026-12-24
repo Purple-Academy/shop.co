@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Brand 1",
+    "logo": "/images/brand-1.png"
+  },
+  {
+    "name": "Brand 2",
+    "logo": "/images/brand-2.png"
+  },
+  {
+    "name": "Brand 3",
+    "logo": "/images/brand-3.png"
+  },
+  {
+    "name": "Brand 4",
+    "logo": "/images/brand-4.png"
+  },
+  {
+    "name": "Brand 5",
+    "logo": "/images/brand-5.png"
+  }
+]

@@ -1,0 +1,25 @@
+name: Markup request
+description: I need a new class or a change in JSX
+title: "Markup: "
+labels: ["markup"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: "Which component"
+      placeholder: "Hero.jsx"
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: "What do you need"
+      placeholder: "A wrapper around the title and text"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What did you try with SCSS only"
+    validations:
+      required: true

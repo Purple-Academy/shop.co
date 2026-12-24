@@ -1,0 +1,19 @@
+{
+  "title": "Find clothes that matches your style",
+  "text": "Browse a wide choice of carefully made clothes, designed to show who you are and to fit your own sense of style.",
+  "image": "/images/hero.png",
+  "stats": [
+    {
+      "value": "200+",
+      "label": "International Brands"
+    },
+    {
+      "value": "2,000+",
+      "label": "High-Quality Products"
+    },
+    {
+      "value": "30,000+",
+      "label": "Happy Customers"
+    }
+  ]
+}

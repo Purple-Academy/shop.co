@@ -1,0 +1,28 @@
+// Owner: Student 4. Ticket: Filters panel
+// Markup: src/components/Filters.jsx, src/components/FilterGroup.jsx, src/components/FilterLinks.jsx
+//
+// Classes for .filters:
+//   .filters
+//   .filters--open
+//   .filters__top
+//   .filters__title
+//   .filters__icon
+//   .filters__close
+//   .filters__apply
+//
+// Classes for .filter-group:
+//   .filter-group
+//   .filter-group--open
+//   .filter-group__toggle
+//   .filter-group__title
+//   .filter-group__icon
+//   .filter-group__body
+//
+// Classes for .filter-links:
+//   .filter-links
+//   .filter-links__item
+//   .filter-links__button
+//   .filter-links__button--active
+//   .filter-links__icon
+
+@use "../abstracts" as *;

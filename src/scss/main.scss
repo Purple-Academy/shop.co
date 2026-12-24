@@ -1,0 +1,46 @@
+// Teacher file. Every SCSS file is already connected here, so you do not need to edit it.
+
+// base
+@use "base/reset";
+@use "base/typography";
+
+// layout
+@use "layout/container";
+@use "layout/top-banner";
+@use "layout/header";
+@use "layout/footer";
+
+// components
+@use "components/button";
+@use "components/rating";
+@use "components/price";
+@use "components/product-card";
+@use "components/quantity";
+@use "components/breadcrumbs";
+@use "components/pagination";
+@use "components/review-card";
+@use "components/color-picker";
+@use "components/size-picker";
+@use "components/price-range";
+
+// sections
+@use "sections/hero";
+@use "sections/brands";
+@use "sections/product-row";
+@use "sections/dress-styles";
+@use "sections/testimonials";
+@use "sections/newsletter";
+@use "sections/filters";
+@use "sections/product-gallery";
+@use "sections/product-info";
+@use "sections/product-options";
+@use "sections/product-tabs";
+@use "sections/reviews";
+@use "sections/cart-items";
+@use "sections/order-summary";
+
+// pages
+@use "pages/catalog";
+@use "pages/product";
+@use "pages/cart";
+@use "pages/not-found";

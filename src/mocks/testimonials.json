@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "author": "Sarah M.",
+    "rating": 5,
+    "text": "The quality is better than I expected. Every piece I ordered, from shirts to jeans, fits well and still looks new."
+  },
+  {
+    "id": 2,
+    "author": "Alex K.",
+    "rating": 5,
+    "text": "Finding clothes that match my style used to be hard. Here I found options for work, weekends and everything between."
+  },
+  {
+    "id": 3,
+    "author": "James L.",
+    "rating": 5,
+    "text": "I like how many different looks there are. The selection is wide, the sizes are right and delivery was quick."
+  },
+  {
+    "id": 4,
+    "author": "Mooen T.",
+    "rating": 5,
+    "text": "Good fabric, clean stitching and honest photos. What arrived was exactly what I saw on the site."
+  },
+  {
+    "id": 5,
+    "author": "Olivia P.",
+    "rating": 5,
+    "text": "I bought two shirts to try and came back a week later for three more. Very happy with the fit."
+  }
+]

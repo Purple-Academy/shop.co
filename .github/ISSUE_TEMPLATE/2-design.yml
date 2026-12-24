@@ -1,0 +1,48 @@
+name: Different from the design
+description: It works, but it does not match Figma
+title: "Design: "
+labels: ["bug", "visual"]
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: "Page"
+      options:
+        - "Home"
+        - "Catalog"
+        - "Product"
+        - "Cart"
+        - "All pages"
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: "Section"
+      placeholder: "Hero"
+    validations:
+      required: true
+  - type: dropdown
+    id: width
+    attributes:
+      label: "Screen width"
+      options:
+        - "1440px"
+        - "390px"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: diff
+    attributes:
+      label: "What is different"
+      placeholder: "Space under the title is 24px, Figma has 40px"
+    validations:
+      required: true
+  - type: textarea
+    id: shot
+    attributes:
+      label: "Figma and our page side by side"
+      placeholder: "Drag images here"
+    validations:
+      required: true

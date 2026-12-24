@@ -1,0 +1,6 @@
+node_modules
+dist
+reports
+src/css/*.css
+src/css/*.map
+.DS_Store
