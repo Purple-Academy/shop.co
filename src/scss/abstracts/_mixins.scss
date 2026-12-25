@@ -1,3 +1,49 @@
 // Owner: Student 3. Ticket: Mixins: breakpoints and helpers
 //
 // Other files use your mixins like this:  @include mobile { ... }
+
+@mixin mobile {
+  @media (width <= 767px) {
+    @content;
+  }
+}
+
+@mixin hover {
+  &:hover {
+    @content;
+  }
+}
+
+
+@mixin align-center {
+  align-items: center;
+}
+
+@mixin d-flex {
+  display: flex;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin justify-between {
+  display: flex;
+  justify-content: space-between;
+}
+
+@mixin justify-center {
+  display: flex;
+  justify-content: center;
+}
+
+@mixin column {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin grid {
+  display: grid;
+}
