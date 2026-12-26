@@ -1,22 +1,22 @@
 [
   {
-    "name": "Brand 1",
+    "name": "VERSACE",
     "logo": "/images/brand-1.png"
   },
   {
-    "name": "Brand 2",
+    "name": "ZARA",
     "logo": "/images/brand-2.png"
   },
   {
-    "name": "Brand 3",
+    "name": "GUCCI",
     "logo": "/images/brand-3.png"
   },
   {
-    "name": "Brand 4",
+    "name": "PRADA",
     "logo": "/images/brand-4.png"
   },
   {
-    "name": "Brand 5",
+    "name": "Calvin Klein",
     "logo": "/images/brand-5.png"
   }
 ]
