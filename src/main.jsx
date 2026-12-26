@@ -6,7 +6,7 @@ import App from "./App.jsx";
 import "./css/main.css";
 
 createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
+  <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
     <CartProvider>
       <App />
     </CartProvider>

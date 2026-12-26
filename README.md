@@ -1,3 +1,5 @@
+**Live site:** https://Purple-Academy.github.io/shop.co/
+
 # SHOP.CO: SCSS team project
 
 We build one online shop together. React, data and images are ready. **You write only SCSS.**
@@ -47,32 +49,32 @@ All commands are in `package.json`, in the `"scripts"` part. `npm run dev` means
 
 ### Every day
 
-| Command | What it does | Why we have it |
-|---|---|---|
-| `npm install` | Downloads all packages into `node_modules` | Run it after cloning, and again when `package.json` changes |
-| `npm run dev` | Starts Sass and the website together | One command instead of two terminals. The page updates when you save |
-| `npm run check` | Runs `lint:scss`, then `build` | GitHub runs the same steps on your PR. Run it first, so you find mistakes earlier |
-| `npm run compare -- hero` | Compares one section with Figma | Shows exactly which pixels are different |
+| Command                   | What it does                               | Why we have it                                                                    |
+| ------------------------- | ------------------------------------------ | --------------------------------------------------------------------------------- |
+| `npm install`             | Downloads all packages into `node_modules` | Run it after cloning, and again when `package.json` changes                       |
+| `npm run dev`             | Starts Sass and the website together       | One command instead of two terminals. The page updates when you save              |
+| `npm run check`           | Runs `lint:scss`, then `build`             | GitHub runs the same steps on your PR. Run it first, so you find mistakes earlier |
+| `npm run compare -- hero` | Compares one section with Figma            | Shows exactly which pixels are different                                          |
 
 ### Code quality
 
-| Command | What it does | Why we have it |
-|---|---|---|
+| Command             | What it does                                 | Why we have it                                             |
+| ------------------- | -------------------------------------------- | ---------------------------------------------------------- |
 | `npm run lint:scss` | Finds mistakes and wrong class names in SCSS | Ten people write code, but it should follow the same rules |
-| `npm run lint:fix` | Fixes simple mistakes for you | Faster than fixing spaces and empty lines by hand |
-| `npm run format` | Formats all SCSS files the same way | Without it, PRs are full of changes in spaces |
+| `npm run lint:fix`  | Fixes simple mistakes for you                | Faster than fixing spaces and empty lines by hand          |
+| `npm run format`    | Formats all SCSS files the same way          | Without it, PRs are full of changes in spaces              |
 
 ### Parts of the bigger commands
 
 You rarely need these alone, but they show how `dev` and `build` work.
 
-| Command | What it does | Why we have it |
-|---|---|---|
-| `npm run sass:build` | Turns `src/scss/main.scss` into `src/css/main.css` once | Browsers do not understand SCSS, only CSS |
-| `npm run sass:watch` | Does the same after every save | `dev` uses it, so you see changes immediately |
-| `npm run dev:app` | Starts only the React website | `dev` uses it. It does not compile SCSS |
-| `npm run build` | Makes the finished website in `dist` | This is the version that goes online |
-| `npm run preview` | Opens the finished website from `dist` | To check the final version. Run `build` first |
+| Command              | What it does                                            | Why we have it                                |
+| -------------------- | ------------------------------------------------------- | --------------------------------------------- |
+| `npm run sass:build` | Turns `src/scss/main.scss` into `src/css/main.css` once | Browsers do not understand SCSS, only CSS     |
+| `npm run sass:watch` | Does the same after every save                          | `dev` uses it, so you see changes immediately |
+| `npm run dev:app`    | Starts only the React website                           | `dev` uses it. It does not compile SCSS       |
+| `npm run build`      | Makes the finished website in `dist`                    | This is the version that goes online          |
+| `npm run preview`    | Opens the finished website from `dist`                  | To check the final version. Run `build` first |
 
 ## How we work with branches
 
@@ -92,20 +94,20 @@ git pull
 git switch -c feature/hero
 ```
 
-| Command | Why |
-|---|---|
-| `git switch main` | A new branch starts from the branch you are on |
-| `git pull` | Downloads the newest work of your classmates |
-| `git switch -c feature/hero` | Creates your branch and opens it |
+| Command                      | Why                                            |
+| ---------------------------- | ---------------------------------------------- |
+| `git switch main`            | A new branch starts from the branch you are on |
+| `git pull`                   | Downloads the newest work of your classmates   |
+| `git switch -c feature/hero` | Creates your branch and opens it               |
 
 The branch name is written in your ticket:
 
-| Name starts with | For |
-|---|---|
-| `practice/` | Git practice. Only this type can change `package.json` |
-| `feature/` | New styles |
-| `fix/` | Bugs and pixel-perfect fixes |
-| `chore/` | Clean-up without visual changes |
+| Name starts with | For                                                    |
+| ---------------- | ------------------------------------------------------ |
+| `practice/`      | Git practice. Only this type can change `package.json` |
+| `feature/`       | New styles                                             |
+| `fix/`           | Bugs and pixel-perfect fixes                           |
+| `chore/`         | Clean-up without visual changes                        |
 
 ### 3. Save your work
 
@@ -232,67 +234,67 @@ You need Chrome or Edge. If the tool cannot find a browser, run `npx playwright 
 
 ## Folders
 
-| Folder | What is inside |
-|---|---|
-| `src/scss` | **Your work** |
-| `src/components`, `src/pages` | React code. Read it to understand the HTML |
-| `src/mocks` | Fake data: products, texts, reviews |
-| `src/context` | Remembers what is in the cart |
-| `src/css` | `main.css`, made by Sass |
-| `public/images` | Pictures shown on the website |
-| `design` | Figma pictures, only for comparing. Not shown on the website |
-| `scripts` | The program behind `npm run compare` |
-| `.github` | Automatic check, PR text and issue forms |
+| Folder                        | What is inside                                               |
+| ----------------------------- | ------------------------------------------------------------ |
+| `src/scss`                    | **Your work**                                                |
+| `src/components`, `src/pages` | React code. Read it to understand the HTML                   |
+| `src/mocks`                   | Fake data: products, texts, reviews                          |
+| `src/context`                 | Remembers what is in the cart                                |
+| `src/css`                     | `main.css`, made by Sass                                     |
+| `public/images`               | Pictures shown on the website                                |
+| `design`                      | Figma pictures, only for comparing. Not shown on the website |
+| `scripts`                     | The program behind `npm run compare`                         |
+| `.github`                     | Automatic check, PR text and issue forms                     |
 
 Inside `src/scss`:
 
-| Folder | What is inside |
-|---|---|
-| `abstracts` | Variables and mixins |
-| `base` | Reset and typography |
-| `layout` | Container, header, footer, top banner |
-| `components` | Small parts used in many places |
-| `sections` | Bigger parts of a page |
-| `pages` | Page layouts |
-| `main.scss` | Connects all files. Already finished |
+| Folder       | What is inside                        |
+| ------------ | ------------------------------------- |
+| `abstracts`  | Variables and mixins                  |
+| `base`       | Reset and typography                  |
+| `layout`     | Container, header, footer, top banner |
+| `components` | Small parts used in many places       |
+| `sections`   | Bigger parts of a page                |
+| `pages`      | Page layouts                          |
+| `main.scss`  | Connects all files. Already finished  |
 
 These folders appear only on your computer, not on GitHub: `node_modules` (packages), `dist` (finished website), `reports` (comparison results).
 
 ## Packages and settings files
 
-| Package | Why we have it |
-|---|---|
-| `react`, `react-dom` | Build the page from components |
-| `react-router-dom` | Opens pages by address, for example `/cart` |
-| `vite`, `@vitejs/plugin-react` | Run and build the website |
-| `sass` | Turns SCSS into CSS |
-| `stylelint`, `stylelint-config-standard-scss` | Find mistakes in SCSS |
-| `prettier` | Formats code |
-| `concurrently` | Runs two commands together in `npm run dev` |
-| `playwright`, `pixelmatch`, `pngjs` | Take screenshots and compare them with Figma |
+| Package                                       | Why we have it                               |
+| --------------------------------------------- | -------------------------------------------- |
+| `react`, `react-dom`                          | Build the page from components               |
+| `react-router-dom`                            | Opens pages by address, for example `/cart`  |
+| `vite`, `@vitejs/plugin-react`                | Run and build the website                    |
+| `sass`                                        | Turns SCSS into CSS                          |
+| `stylelint`, `stylelint-config-standard-scss` | Find mistakes in SCSS                        |
+| `prettier`                                    | Formats code                                 |
+| `concurrently`                                | Runs two commands together in `npm run dev`  |
+| `playwright`, `pixelmatch`, `pngjs`           | Take screenshots and compare them with Figma |
 
-| File | Why we have it |
-|---|---|
-| `package.json` | Commands and packages |
+| File                | Why we have it                                                  |
+| ------------------- | --------------------------------------------------------------- |
+| `package.json`      | Commands and packages                                           |
 | `package-lock.json` | Exact package versions, so everyone has the same. Never edit it |
-| `.nvmrc` | Node.js version |
-| `.stylelintrc.json` | Rules for `lint:scss` |
-| `.prettierrc.json` | Rules for `format` |
-| `.gitignore` | Files that must not go to GitHub |
-| `.gitattributes` | Same line endings on Windows and Mac |
-| `vite.config.js` | Vite settings |
-| `index.html` | The first page the browser opens. Fonts are connected here |
+| `.nvmrc`            | Node.js version                                                 |
+| `.stylelintrc.json` | Rules for `lint:scss`                                           |
+| `.prettierrc.json`  | Rules for `format`                                              |
+| `.gitignore`        | Files that must not go to GitHub                                |
+| `.gitattributes`    | Same line endings on Windows and Mac                            |
+| `vite.config.js`    | Vite settings                                                   |
+| `index.html`        | The first page the browser opens. Fonts are connected here      |
 
 ## Problems and solutions
 
-| Problem | Solution |
-|---|---|
-| `Missing script` or `Could not read package.json` | You are in the wrong folder. Run `cd shopco-scss` |
-| A package is not found | Run `npm install` |
-| My styles do not appear | Is `npm run dev` running? Look for a red Sass error in the terminal |
-| I started working in `main` | Before committing: `git switch -c feature/hero`. Your changes come with you |
-| Push to `main` is rejected | This is correct. Create a branch and open a PR |
-| The check on my PR is red | Click **Details** to see the step, then run `npm run check` |
+| Problem                                           | Solution                                                                    |
+| ------------------------------------------------- | --------------------------------------------------------------------------- |
+| `Missing script` or `Could not read package.json` | You are in the wrong folder. Run `cd shopco-scss`                           |
+| A package is not found                            | Run `npm install`                                                           |
+| My styles do not appear                           | Is `npm run dev` running? Look for a red Sass error in the terminal         |
+| I started working in `main`                       | Before committing: `git switch -c feature/hero`. Your changes come with you |
+| Push to `main` is rejected                        | This is correct. Create a branch and open a PR                              |
+| The check on my PR is red                         | Click **Details** to see the step, then run `npm run check`                 |
 
 ## Design
 
