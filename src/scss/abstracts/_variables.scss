@@ -1,3 +1,67 @@
 // Owner: Student 1. Ticket: Variables: colors, spacing, radius
 //
 // Other files use your variables like this:  color: $color-black;
+// ---------- Colors (the only file that contains color values) ----------
+$color-black: #000000;
+$color-white: #ffffff;
+$color-black-50: #00000080;              // inactive page numbers
+$color-black-60: #00000099;              // secondary text
+$color-black-40: #00000066;              // placeholders, old prices
+$color-black-30: #0000004d;              // old price on product page
+$color-black-10: #0000001a;              // borders and dividers
+$color-black-06: #0000000f;              // active page number
+$color-gray-light: #f0f0f0;              // inputs, chips, footer
+$color-gray-hero: #f2f0f1;               // hero background
+$color-gray-card: #f0eeed;               // product image background
+$color-red: #ff3333;                     // discounts
+$color-red-10: #ff33331a;                // discount badge background
+
+// Product color swatches (sampled from the design render)
+$color-swatch-green: #00c12b;
+$color-swatch-red: #f50606;
+$color-swatch-yellow: #f5dd06;
+$color-swatch-orange: #f57906;
+$color-swatch-cyan: #06caf5;
+$color-swatch-blue: #063af5;
+$color-swatch-purple: #7d06f5;
+$color-swatch-pink: #f506a4;
+$color-swatch-olive: #4f4631;
+$color-swatch-teal: #314f4a;
+$color-swatch-navy: #31344f;
+
+// ---------- Spacing ----------
+$spacing-2: 2px;
+$spacing-4: 4px;
+$spacing-6: 6px;
+$spacing-8: 8px;
+$spacing-10: 10px;
+$spacing-12: 12px;
+$spacing-14: 14px;
+$spacing-16: 16px;
+$spacing-20: 20px;
+$spacing-24: 24px;
+$spacing-28: 28px;
+$spacing-32: 32px;
+$spacing-36: 36px;
+$spacing-40: 40px;
+$spacing-48: 48px;
+$spacing-54: 54px;
+$spacing-64: 64px;
+$spacing-72: 72px;
+$spacing-80: 80px;
+
+// ---------- Border radius ----------
+$radius-sm: 8px;
+$radius-thumb: 9px;
+$radius-md: 20px;
+$radius-lg: 40px;
+$radius-pill: 62px;
+$radius-circle: 50%;
+
+// ---------- Layout ----------
+$page-width: 1440px;
+$container-width: 1240px;
+
+// ---------- Type ----------
+$font-body: "Satoshi", "DM Sans", sans-serif;
+$font-heading: "Integral CF", "Montserrat", sans-serif;
