@@ -1,8 +1,10 @@
 name: Deploy
 
-# Start after every merge into main. workflow_dispatch adds a manual button in the Actions tab.
+# Start when Check finishes on main. workflow_dispatch adds a manual button in the Actions tab.
 on:
-  push:
+  workflow_run:
+    workflows: [Check]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -19,13 +21,17 @@ concurrency:
 
 jobs:
   deploy:
+    # Run only if Check passed after a merge, or if started by hand
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      # Download our code
+      # Download exactly the code that Check tested
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       # Install Node.js with the version from .nvmrc
       - uses: actions/setup-node@v7
